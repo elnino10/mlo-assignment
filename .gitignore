@@ -1,0 +1,23 @@
+# Python environments
+**/.venv/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Raw datasets
+**/data/
+
+# MediaPipe model downloaded by the lecturer's extractor
+**/hand_landmarker.task
+
+# Environment secrets
+.env
+.env.*
+!.env.example
